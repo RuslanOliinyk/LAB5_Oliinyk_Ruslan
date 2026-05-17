@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\bin\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.exe
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\bin\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.deps.json
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\bin\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.runtimeconfig.json
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\bin\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.dll
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\bin\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.pdb
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\obj\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\obj\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\obj\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.AssemblyInfo.cs
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\obj\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\obj\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.dll
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\obj\Debug\net10.0\refint\LAB1_ТСПП_Oliinyk_Ruslan.dll
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\obj\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.pdb
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\obj\Debug\net10.0\LAB1_ТСПП_Oliinyk_Ruslan.genruntimeconfig.cache
+C:\Users\User\source\repos\LAB1_ТСПП_Oliinyk_Ruslan\LAB1_ТСПП_Oliinyk_Ruslan\obj\Debug\net10.0\ref\LAB1_ТСПП_Oliinyk_Ruslan.dll

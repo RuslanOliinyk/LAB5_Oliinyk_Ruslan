@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F53D7684-AA91-4A5A-B420-F71449177124}|LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan.csproj|c:\\users\\user\\source\\repos\\lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53D7684-AA91-4A5A-B420-F71449177124}|LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan.csproj|solutionrelative:lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53D7684-AA91-4A5A-B420-F71449177124}|LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan.csproj|c:\\users\\user\\source\\repos\\lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\composite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53D7684-AA91-4A5A-B420-F71449177124}|LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan.csproj|solutionrelative:lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\composite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53D7684-AA91-4A5A-B420-F71449177124}|LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan.csproj|c:\\users\\user\\source\\repos\\lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\factorymethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53D7684-AA91-4A5A-B420-F71449177124}|LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan.csproj|solutionrelative:lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\factorymethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53D7684-AA91-4A5A-B420-F71449177124}|LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan.csproj|c:\\users\\user\\source\\repos\\lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53D7684-AA91-4A5A-B420-F71449177124}|LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan.csproj|solutionrelative:lab1_\u0442\u0441\u043F\u043F_oliinyk_ruslan\\strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Strategy.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Strategy.cs",
+              "RelativeDocumentMoniker": "LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Strategy.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Strategy.cs*",
+              "RelativeToolTip": "LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Strategy.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:09:51.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Composite.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Composite.cs",
+              "RelativeDocumentMoniker": "LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Composite.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Composite.cs",
+              "RelativeToolTip": "LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Composite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:09:29.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FactoryMethod.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\FactoryMethod.cs",
+              "RelativeDocumentMoniker": "LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\FactoryMethod.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\FactoryMethod.cs*",
+              "RelativeToolTip": "LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\FactoryMethod.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:09:06.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Program.cs",
+              "RelativeDocumentMoniker": "LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Program.cs*",
+              "RelativeToolTip": "LAB1_\u0422\u0421\u041F\u041F_Oliinyk_Ruslan\\Program.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:06:43.117Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
